@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-11-28T18:51:16.690401+00:00",
+  "scraped_at": "2026-11-29T00:29:15.388634+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 848838.19,
-    "donations_count": 2397,
+    "donated": 848957.19,
+    "donations_count": 2398,
     "goal": 1000000.0
   },
   "states": [
@@ -331,7 +331,7 @@
     {
       "rank": 30,
       "name": "Texas Battalion",
-      "amount": 17966.22,
+      "amount": 18085.22,
       "url": "https://car4ukraine.com/campaigns/50forua-texas-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/texas.svg",
       "vehicles_delivered": 0.75,
