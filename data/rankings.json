@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-02T08:49:45.387474+00:00",
+  "scraped_at": "2026-12-03T11:20:38.575968+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 850981.19,
-    "donations_count": 2411,
+    "donated": 850241.19,
+    "donations_count": 2412,
     "goal": 1000000.0
   },
-  "baseline_date": "2026-11-25T12:38:52.199783+00:00",
+  "baseline_date": "2026-11-26T15:00:00.397936+00:00",
   "states": [
     {
       "rank": 1,
@@ -27,7 +27,7 @@
     {
       "rank": 2,
       "name": "Florida Battalion",
-      "amount": 101821.34,
+      "amount": 102281.34,
       "url": "https://car4ukraine.com/campaigns/50forua-florida-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/florida.svg",
       "vehicles_delivered": 4.0,
@@ -35,7 +35,7 @@
       "fundraising_rank": 31,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/florida-battalion",
       "amount_7d_ago": 101821.34,
-      "delta_7d": 0.0,
+      "delta_7d": 460.0,
       "vehicles_delivered_7d_ago": 4.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -587,6 +587,22 @@
       "rank_improvement_7d": 1
     },
     {
+      "rank": 2,
+      "name": "Florida Battalion",
+      "amount": 102281.34,
+      "url": "https://car4ukraine.com/campaigns/50forua-florida-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/florida.svg",
+      "vehicles_delivered": 4.0,
+      "includes_help99": true,
+      "fundraising_rank": 31,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/florida-battalion",
+      "amount_7d_ago": 101821.34,
+      "delta_7d": 460.0,
+      "vehicles_delivered_7d_ago": 4.0,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
       "rank": 30,
       "name": "Texas Battalion",
       "amount": 18085.22,
@@ -711,22 +727,6 @@
       "amount_7d_ago": 69964.0,
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 5.0,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 2,
-      "name": "Florida Battalion",
-      "amount": 101821.34,
-      "url": "https://car4ukraine.com/campaigns/50forua-florida-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/florida.svg",
-      "vehicles_delivered": 4.0,
-      "includes_help99": true,
-      "fundraising_rank": 31,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/florida-battalion",
-      "amount_7d_ago": 101821.34,
-      "delta_7d": 0.0,
-      "vehicles_delivered_7d_ago": 4.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }

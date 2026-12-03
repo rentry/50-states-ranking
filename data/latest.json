@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-02T08:49:45.387474+00:00",
+  "scraped_at": "2026-12-03T11:20:38.575968+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 850981.19,
-    "donations_count": 2411,
+    "donated": 850241.19,
+    "donations_count": 2412,
     "goal": 1000000.0
   },
   "states": [
@@ -23,7 +23,7 @@
     {
       "rank": 2,
       "name": "Florida Battalion",
-      "amount": 101821.34,
+      "amount": 102281.34,
       "url": "https://car4ukraine.com/campaigns/50forua-florida-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/florida.svg",
       "vehicles_delivered": 4.0,
