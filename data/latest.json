@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-05T17:06:16.517021+00:00",
+  "scraped_at": "2026-12-05T23:10:04.247630+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 853598.19,
-    "donations_count": 2419,
+    "donated": 854271.19,
+    "donations_count": 2420,
     "goal": 1000000.0
   },
   "states": [
@@ -232,7 +232,7 @@
     {
       "rank": 21,
       "name": "New York Battalion",
-      "amount": 27356.42,
+      "amount": 28029.42,
       "url": "https://car4ukraine.com/campaigns/50forua-ny-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-york.svg",
       "vehicles_delivered": 1.0,
