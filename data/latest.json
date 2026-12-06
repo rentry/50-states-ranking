@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-06T16:59:25.938414+00:00",
+  "scraped_at": "2026-12-06T23:15:14.452923+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 854271.19,
-    "donations_count": 2420,
+    "donated": 854506.19,
+    "donations_count": 2422,
     "goal": 1000000.0
   },
   "states": [
@@ -34,7 +34,7 @@
     {
       "rank": 3,
       "name": "Michigan Regiment",
-      "amount": 62426.0,
+      "amount": 62661.0,
       "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
       "vehicles_delivered": 4.0,
