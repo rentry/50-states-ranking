@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-07T07:51:35.463877+00:00",
+  "scraped_at": "2026-12-07T21:44:50.372634+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 854506.19,
-    "donations_count": 2422,
+    "donated": 854860.19,
+    "donations_count": 2425,
     "goal": 1000000.0
   },
   "states": [
@@ -45,7 +45,7 @@
     {
       "rank": 4,
       "name": "Arizona Regiment",
-      "amount": 41493.0,
+      "amount": 41608.0,
       "url": "https://car4ukraine.com/campaigns/50forua-arizona-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/arizona.svg",
       "vehicles_delivered": 3.25,
@@ -89,7 +89,7 @@
     {
       "rank": 8,
       "name": "New Jersey Battalion",
-      "amount": 28752.0,
+      "amount": 28871.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-jersey-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-jersey.svg",
       "vehicles_delivered": 2.25,
@@ -133,7 +133,7 @@
     {
       "rank": 12,
       "name": "Washington Battalion",
-      "amount": 21278.0,
+      "amount": 21398.0,
       "url": "https://car4ukraine.com/campaigns/50forua-washington-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/washington.svg",
       "vehicles_delivered": 1.5,
