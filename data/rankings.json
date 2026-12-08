@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-08T07:35:20.646098+00:00",
+  "scraped_at": "2026-12-08T20:16:45.938850+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 854860.19,
-    "donations_count": 2425,
+    "donated": 854912.19,
+    "donations_count": 2426,
     "goal": 1000000.0
   },
   "baseline_date": "2026-12-01T10:43:17.144320+00:00",
@@ -299,7 +299,7 @@
     {
       "rank": 19,
       "name": "New Hampshire Battalion",
-      "amount": 17432.0,
+      "amount": 17485.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
       "vehicles_delivered": 1.25,
@@ -307,7 +307,7 @@
       "fundraising_rank": 17,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
       "amount_7d_ago": 17432.0,
-      "delta_7d": 0.0,
+      "delta_7d": 53.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -715,18 +715,18 @@
       "rank_improvement_7d": null
     },
     {
-      "rank": 25,
-      "name": "Pennsylvania Battalion",
-      "amount": 14949.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-pennsylvania-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/pennsylvania.svg",
-      "vehicles_delivered": 1.0,
+      "rank": 19,
+      "name": "New Hampshire Battalion",
+      "amount": 17485.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
+      "vehicles_delivered": 1.25,
       "includes_help99": false,
-      "fundraising_rank": 20,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/pennsylvania-battalion",
-      "amount_7d_ago": 14896.0,
+      "fundraising_rank": 17,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
+      "amount_7d_ago": 17432.0,
       "delta_7d": 53.0,
-      "vehicles_delivered_7d_ago": 1.0,
+      "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }
