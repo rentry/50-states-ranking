@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-08T20:16:45.938850+00:00",
+  "scraped_at": "2026-12-09T05:34:39.022791+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
     "donated": 854912.19,
     "donations_count": 2426,
     "goal": 1000000.0
   },
-  "baseline_date": "2026-12-01T10:43:17.144320+00:00",
+  "baseline_date": "2026-12-02T08:49:45.387474+00:00",
   "states": [
     {
       "rank": 1,
@@ -146,8 +146,8 @@
       "includes_help99": false,
       "fundraising_rank": 5,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/iowa-battalion",
-      "amount_7d_ago": 30520.0,
-      "delta_7d": 11.0,
+      "amount_7d_ago": 30531.0,
+      "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -162,8 +162,8 @@
       "includes_help99": false,
       "fundraising_rank": 9,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/arkansas-battalion",
-      "amount_7d_ago": 28060.0,
-      "delta_7d": 52.0,
+      "amount_7d_ago": 28112.0,
+      "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -290,8 +290,8 @@
       "includes_help99": false,
       "fundraising_rank": 16,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/wisconsin-battalion",
-      "amount_7d_ago": 17411.0,
-      "delta_7d": 100.0,
+      "amount_7d_ago": 17511.0,
+      "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -338,8 +338,8 @@
       "includes_help99": true,
       "fundraising_rank": 32,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-york-battalion",
-      "amount_7d_ago": 26588.42,
-      "delta_7d": 1441.0,
+      "amount_7d_ago": 27356.42,
+      "delta_7d": 673.0,
       "vehicles_delivered_7d_ago": 1.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -612,8 +612,8 @@
       "includes_help99": true,
       "fundraising_rank": 32,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-york-battalion",
-      "amount_7d_ago": 26588.42,
-      "delta_7d": 1441.0,
+      "amount_7d_ago": 27356.42,
+      "delta_7d": 673.0,
       "vehicles_delivered_7d_ago": 1.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -699,22 +699,6 @@
       "rank_improvement_7d": null
     },
     {
-      "rank": 18,
-      "name": "Wisconsin Battalion",
-      "amount": 17511.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-wi-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/wisconsin.svg",
-      "vehicles_delivered": 1.25,
-      "includes_help99": false,
-      "fundraising_rank": 16,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/wisconsin-battalion",
-      "amount_7d_ago": 17411.0,
-      "delta_7d": 100.0,
-      "vehicles_delivered_7d_ago": 1.25,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
       "rank": 19,
       "name": "New Hampshire Battalion",
       "amount": 17485.0,
@@ -727,6 +711,22 @@
       "amount_7d_ago": 17432.0,
       "delta_7d": 53.0,
       "vehicles_delivered_7d_ago": 1.25,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
+      "rank": 25,
+      "name": "Pennsylvania Battalion",
+      "amount": 14949.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-pennsylvania-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/pennsylvania.svg",
+      "vehicles_delivered": 1.0,
+      "includes_help99": false,
+      "fundraising_rank": 20,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/pennsylvania-battalion",
+      "amount_7d_ago": 14896.0,
+      "delta_7d": 53.0,
+      "vehicles_delivered_7d_ago": 1.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }
