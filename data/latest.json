@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-09T20:38:10.721666+00:00",
+  "scraped_at": "2026-12-10T09:25:40.715905+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 855481.19,
-    "donations_count": 2433,
+    "donated": 856249.19,
+    "donations_count": 2437,
     "goal": 1000000.0
   },
   "states": [
@@ -23,7 +23,7 @@
     {
       "rank": 2,
       "name": "Michigan Regiment",
-      "amount": 63230.0,
+      "amount": 63511.0,
       "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
       "vehicles_delivered": 5.0,
@@ -122,7 +122,7 @@
     {
       "rank": 11,
       "name": "DC Battalion",
-      "amount": 25728.0,
+      "amount": 25978.0,
       "url": "https://car4ukraine.com/campaigns/50forua-dc-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/district-of-columbia.svg",
       "vehicles_delivered": 2.0,
@@ -144,7 +144,7 @@
     {
       "rank": 13,
       "name": "California Battalion",
-      "amount": 22251.22,
+      "amount": 22490.22,
       "url": "https://car4ukraine.com/campaigns/50forua-california-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/california.svg",
       "vehicles_delivered": 1.25,
