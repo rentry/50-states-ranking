@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-13T02:45:57.752501+00:00",
+  "scraped_at": "2026-12-13T17:25:39.152634+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 858731.19,
-    "donations_count": 2453,
+    "donated": 859685.19,
+    "donations_count": 2456,
     "goal": 1000000.0
   },
-  "baseline_date": "2026-12-05T23:10:04.247630+00:00",
+  "baseline_date": "2026-12-06T16:59:25.938414+00:00",
   "states": [
     {
       "rank": 1,
@@ -27,7 +27,7 @@
     {
       "rank": 2,
       "name": "Michigan Regiment",
-      "amount": 63588.0,
+      "amount": 64178.0,
       "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
       "vehicles_delivered": 5.0,
@@ -35,7 +35,7 @@
       "fundraising_rank": 2,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/michigan-battalion",
       "amount_7d_ago": 62426.0,
-      "delta_7d": 1162.0,
+      "delta_7d": 1752.0,
       "vehicles_delivered_7d_ago": 4.0,
       "vehicles_delta_7d": 1.0,
       "rank_improvement_7d": 1
@@ -315,7 +315,7 @@
     {
       "rank": 20,
       "name": "Vermont Battalion",
-      "amount": 16678.0,
+      "amount": 16793.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-vermont-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/vermont.svg",
       "vehicles_delivered": 1.25,
@@ -323,7 +323,7 @@
       "fundraising_rank": 18,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/vermont-battalion",
       "amount_7d_ago": 16678.0,
-      "delta_7d": 0.0,
+      "delta_7d": 115.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -573,7 +573,7 @@
     {
       "rank": 2,
       "name": "Michigan Regiment",
-      "amount": 63588.0,
+      "amount": 64178.0,
       "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
       "vehicles_delivered": 5.0,
@@ -581,7 +581,7 @@
       "fundraising_rank": 2,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/michigan-battalion",
       "amount_7d_ago": 62426.0,
-      "delta_7d": 1162.0,
+      "delta_7d": 1752.0,
       "vehicles_delivered_7d_ago": 4.0,
       "vehicles_delta_7d": 1.0,
       "rank_improvement_7d": 1
@@ -715,17 +715,17 @@
       "rank_improvement_7d": null
     },
     {
-      "rank": 19,
-      "name": "New Hampshire Battalion",
-      "amount": 17485.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
+      "rank": 20,
+      "name": "Vermont Battalion",
+      "amount": 16793.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-new-vermont-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/vermont.svg",
       "vehicles_delivered": 1.25,
       "includes_help99": false,
-      "fundraising_rank": 17,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
-      "amount_7d_ago": 17432.0,
-      "delta_7d": 53.0,
+      "fundraising_rank": 18,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/vermont-battalion",
+      "amount_7d_ago": 16678.0,
+      "delta_7d": 115.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
