@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-13T17:25:39.152634+00:00",
+  "scraped_at": "2026-12-14T07:42:03.462765+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 859685.19,
-    "donations_count": 2456,
+    "donated": 859809.19,
+    "donations_count": 2457,
     "goal": 1000000.0
   },
   "states": [
@@ -100,7 +100,7 @@
     {
       "rank": 9,
       "name": "Iowa Battalion",
-      "amount": 30650.0,
+      "amount": 30775.0,
       "url": "https://car4ukraine.com/campaigns/50forua-iowa-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/iowa.svg",
       "vehicles_delivered": 2.0,
@@ -154,25 +154,25 @@
     },
     {
       "rank": 14,
+      "name": "Tennessee Battalion",
+      "amount": 19438.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 12,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion"
+    },
+    {
+      "rank": 15,
       "name": "Utah Battalion",
       "amount": 19332.0,
       "url": "https://car4ukraine.com/campaigns/50forua-utah-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/utah.svg",
       "vehicles_delivered": 1.25,
       "includes_help99": false,
-      "fundraising_rank": 12,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/utah-battalion"
-    },
-    {
-      "rank": 15,
-      "name": "Tennessee Battalion",
-      "amount": 18311.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
-      "vehicles_delivered": 1.25,
-      "includes_help99": false,
       "fundraising_rank": 13,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion"
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/utah-battalion"
     },
     {
       "rank": 16,
