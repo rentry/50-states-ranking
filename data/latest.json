@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-15T04:56:58.880664+00:00",
+  "scraped_at": "2026-12-16T01:01:47.404655+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 866017.19,
-    "donations_count": 2464,
+    "donated": 866137.19,
+    "donations_count": 2465,
     "goal": 1000000.0
   },
   "states": [
@@ -144,7 +144,7 @@
     {
       "rank": 13,
       "name": "California Battalion",
-      "amount": 22872.22,
+      "amount": 22992.22,
       "url": "https://car4ukraine.com/campaigns/50forua-california-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/california.svg",
       "vehicles_delivered": 1.25,
