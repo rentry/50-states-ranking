@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-17T21:07:20.600436+00:00",
+  "scraped_at": "2026-12-18T00:29:33.085071+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 871705.19,
-    "donations_count": 2473,
+    "donated": 871945.19,
+    "donations_count": 2474,
     "goal": 1000000.0
   },
   "baseline_date": "2026-12-11T03:18:03.622218+00:00",
@@ -27,7 +27,7 @@
     {
       "rank": 2,
       "name": "Michigan Regiment",
-      "amount": 64229.0,
+      "amount": 64469.0,
       "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
       "vehicles_delivered": 5.0,
@@ -35,7 +35,7 @@
       "fundraising_rank": 2,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/michigan-battalion",
       "amount_7d_ago": 63536.0,
-      "delta_7d": 693.0,
+      "delta_7d": 933.0,
       "vehicles_delivered_7d_ago": 5.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -619,6 +619,22 @@
       "rank_improvement_7d": 1
     },
     {
+      "rank": 2,
+      "name": "Michigan Regiment",
+      "amount": 64469.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
+      "vehicles_delivered": 5.0,
+      "includes_help99": false,
+      "fundraising_rank": 2,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/michigan-battalion",
+      "amount_7d_ago": 63536.0,
+      "delta_7d": 933.0,
+      "vehicles_delivered_7d_ago": 5.0,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
       "rank": 13,
       "name": "Washington Battalion",
       "amount": 22112.0,
@@ -631,22 +647,6 @@
       "amount_7d_ago": 21398.0,
       "delta_7d": 714.0,
       "vehicles_delivered_7d_ago": 1.5,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 2,
-      "name": "Michigan Regiment",
-      "amount": 64229.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-michigan-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/michigan.svg",
-      "vehicles_delivered": 5.0,
-      "includes_help99": false,
-      "fundraising_rank": 2,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/michigan-battalion",
-      "amount_7d_ago": 63536.0,
-      "delta_7d": 693.0,
-      "vehicles_delivered_7d_ago": 5.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     },
