@@ -1,10 +1,10 @@
 {
-  "scraped_at": "2026-12-20T18:14:55.164706+00:00",
+  "scraped_at": "2026-12-20T22:16:18.489850+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 873641.19,
-    "donations_count": 2491,
-    "goal": 1000000.0
+    "donated": 873761.19,
+    "donations_count": 2492,
+    "goal": 10000000.0
   },
   "baseline_date": "2026-12-13T17:25:39.152634+00:00",
   "states": [
@@ -139,7 +139,7 @@
     {
       "rank": 9,
       "name": "Iowa Battalion",
-      "amount": 30775.0,
+      "amount": 30895.0,
       "url": "https://car4ukraine.com/campaigns/50forua-iowa-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/iowa.svg",
       "vehicles_delivered": 2.0,
@@ -147,7 +147,7 @@
       "fundraising_rank": 5,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/iowa-battalion",
       "amount_7d_ago": 30650.0,
-      "delta_7d": 125.0,
+      "delta_7d": 245.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -683,6 +683,22 @@
       "rank_improvement_7d": null
     },
     {
+      "rank": 9,
+      "name": "Iowa Battalion",
+      "amount": 30895.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-iowa-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/iowa.svg",
+      "vehicles_delivered": 2.0,
+      "includes_help99": false,
+      "fundraising_rank": 5,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/iowa-battalion",
+      "amount_7d_ago": 30650.0,
+      "delta_7d": 245.0,
+      "vehicles_delivered_7d_ago": 2.0,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
       "rank": 5,
       "name": "Connecticut Regiment",
       "amount": 39381.0,
@@ -695,22 +711,6 @@
       "amount_7d_ago": 39141.0,
       "delta_7d": 240.0,
       "vehicles_delivered_7d_ago": 3.0,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 9,
-      "name": "Iowa Battalion",
-      "amount": 30775.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-iowa-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/iowa.svg",
-      "vehicles_delivered": 2.0,
-      "includes_help99": false,
-      "fundraising_rank": 5,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/iowa-battalion",
-      "amount_7d_ago": 30650.0,
-      "delta_7d": 125.0,
-      "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     },
