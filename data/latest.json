@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-22T16:38:55.634941+00:00",
+  "scraped_at": "2026-12-22T21:52:43.851251+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 875555.19,
-    "donations_count": 2498,
+    "donated": 875561.19,
+    "donations_count": 2499,
     "goal": 10000000.0
   },
   "states": [
@@ -353,7 +353,7 @@
     {
       "rank": 32,
       "name": "North Carolina Battalion",
-      "amount": 7158.0,
+      "amount": 7163.0,
       "url": "https://car4ukraine.com/campaigns/50forua-nc-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/north-carolina.svg",
       "vehicles_delivered": 0.5,
