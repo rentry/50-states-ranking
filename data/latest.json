@@ -1,18 +1,18 @@
 {
-  "scraped_at": "2026-12-22T08:44:36.637523+00:00",
+  "scraped_at": "2026-12-22T16:38:55.634941+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 875455.19,
-    "donations_count": 2497,
+    "donated": 875555.19,
+    "donations_count": 2498,
     "goal": 10000000.0
   },
   "states": [
     {
       "rank": 1,
       "name": "Ohio Regiment",
-      "amount": 75644.0,
+      "amount": 75744.0,
       "url": "https://car4ukraine.com/campaigns/50forua-ohio-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/ohio.svg",
       "vehicles_delivered": 5.0,
