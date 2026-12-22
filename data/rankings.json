@@ -1,9 +1,9 @@
 {
-  "scraped_at": "2026-12-22T01:18:59.346390+00:00",
+  "scraped_at": "2026-12-22T08:44:36.637523+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 875206.19,
-    "donations_count": 2496,
+    "donated": 875455.19,
+    "donations_count": 2497,
     "goal": 10000000.0
   },
   "baseline_date": "2026-12-15T04:56:58.880664+00:00",
@@ -491,7 +491,7 @@
     {
       "rank": 31,
       "name": "Illinois Battalion",
-      "amount": 10010.0,
+      "amount": 10259.0,
       "url": "https://car4ukraine.com/campaigns/50forua-illinois-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/illinois.svg",
       "vehicles_delivered": 0.5,
@@ -499,7 +499,7 @@
       "fundraising_rank": 27,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/illinois-battalion",
       "amount_7d_ago": 8812.0,
-      "delta_7d": 1198.0,
+      "delta_7d": 1447.0,
       "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -589,7 +589,7 @@
     {
       "rank": 31,
       "name": "Illinois Battalion",
-      "amount": 10010.0,
+      "amount": 10259.0,
       "url": "https://car4ukraine.com/campaigns/50forua-illinois-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/illinois.svg",
       "vehicles_delivered": 0.5,
@@ -597,7 +597,7 @@
       "fundraising_rank": 27,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/illinois-battalion",
       "amount_7d_ago": 8812.0,
-      "delta_7d": 1198.0,
+      "delta_7d": 1447.0,
       "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
