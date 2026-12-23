@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-23T02:09:40.128028+00:00",
+  "scraped_at": "2026-12-23T09:48:40.113866+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
     "donated": 875561.19,
     "donations_count": 2499,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-16T01:01:47.404655+00:00",
+  "baseline_date": "2026-12-16T12:15:59.355049+00:00",
   "states": [
     {
       "rank": 1,
@@ -18,8 +18,8 @@
       "includes_help99": false,
       "fundraising_rank": 1,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/ohio-regiment",
-      "amount_7d_ago": 69964.0,
-      "delta_7d": 5780.0,
+      "amount_7d_ago": 70064.0,
+      "delta_7d": 5680.0,
       "vehicles_delivered_7d_ago": 5.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -91,7 +91,7 @@
     {
       "rank": 6,
       "name": "Virginia Battalion",
-      "amount": 30257.0,
+      "amount": 30357.0,
       "url": "https://car4ukraine.com/campaigns/50forua-virginia-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/virginia.svg",
       "vehicles_delivered": 2.25,
@@ -99,7 +99,7 @@
       "fundraising_rank": 6,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/virginia-battalion-merchandise",
       "amount_7d_ago": 30007.0,
-      "delta_7d": 250.0,
+      "delta_7d": 350.0,
       "vehicles_delivered_7d_ago": 2.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -219,7 +219,7 @@
     {
       "rank": 14,
       "name": "Tennessee Battalion",
-      "amount": 20464.0,
+      "amount": 20584.0,
       "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
       "vehicles_delivered": 1.25,
@@ -227,7 +227,7 @@
       "fundraising_rank": 12,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion",
       "amount_7d_ago": 20459.0,
-      "delta_7d": 5.0,
+      "delta_7d": 125.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -580,8 +580,8 @@
       "includes_help99": false,
       "fundraising_rank": 1,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/ohio-regiment",
-      "amount_7d_ago": 69964.0,
-      "delta_7d": 5780.0,
+      "amount_7d_ago": 70064.0,
+      "delta_7d": 5680.0,
       "vehicles_delivered_7d_ago": 5.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -637,7 +637,7 @@
     {
       "rank": 6,
       "name": "Virginia Battalion",
-      "amount": 30257.0,
+      "amount": 30357.0,
       "url": "https://car4ukraine.com/campaigns/50forua-virginia-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/virginia.svg",
       "vehicles_delivered": 2.25,
@@ -645,8 +645,24 @@
       "fundraising_rank": 6,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/virginia-battalion-merchandise",
       "amount_7d_ago": 30007.0,
-      "delta_7d": 250.0,
+      "delta_7d": 350.0,
       "vehicles_delivered_7d_ago": 2.25,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
+      "rank": 14,
+      "name": "Tennessee Battalion",
+      "amount": 20584.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 12,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion",
+      "amount_7d_ago": 20459.0,
+      "delta_7d": 125.0,
+      "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     },
@@ -711,22 +727,6 @@
       "amount_7d_ago": 17685.0,
       "delta_7d": 62.0,
       "vehicles_delivered_7d_ago": 1.25,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 26,
-      "name": "Maine Battalion",
-      "amount": 14064.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-maine-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/maine.svg",
-      "vehicles_delivered": 1.0,
-      "includes_help99": false,
-      "fundraising_rank": 21,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/maine-battalion",
-      "amount_7d_ago": 14009.0,
-      "delta_7d": 55.0,
-      "vehicles_delivered_7d_ago": 1.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }
