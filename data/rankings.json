@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-24T11:21:54.810837+00:00",
+  "scraped_at": "2026-12-24T18:39:03.278183+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 875851.19,
-    "donations_count": 2502,
+    "donated": 875951.19,
+    "donations_count": 2503,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-17T09:37:43.146588+00:00",
+  "baseline_date": "2026-12-17T16:27:44.955003+00:00",
   "states": [
     {
       "rank": 1,
@@ -86,7 +86,7 @@
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 3.0,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 6,
@@ -102,7 +102,7 @@
       "delta_7d": 350.0,
       "vehicles_delivered_7d_ago": 2.25,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 7,
@@ -118,7 +118,7 @@
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.25,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 8,
@@ -134,7 +134,7 @@
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.25,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 9,
@@ -150,7 +150,7 @@
       "delta_7d": 120.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 10,
@@ -166,7 +166,7 @@
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 11,
@@ -182,7 +182,7 @@
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 12,
@@ -198,7 +198,7 @@
       "delta_7d": 119.0,
       "vehicles_delivered_7d_ago": 1.5,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 13,
@@ -212,8 +212,8 @@
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/california-battalion",
       "amount_7d_ago": 22992.22,
       "delta_7d": 0.0,
-      "vehicles_delivered_7d_ago": 1.25,
-      "vehicles_delta_7d": 0.0,
+      "vehicles_delivered_7d_ago": 3.25,
+      "vehicles_delta_7d": -2.0,
       "rank_improvement_7d": null
     },
     {
@@ -632,7 +632,7 @@
       "delta_7d": 350.0,
       "vehicles_delivered_7d_ago": 2.25,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 16,
@@ -696,7 +696,7 @@
       "delta_7d": 120.0,
       "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 12,
@@ -712,7 +712,7 @@
       "delta_7d": 119.0,
       "vehicles_delivered_7d_ago": 1.5,
       "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
+      "rank_improvement_7d": 1
     },
     {
       "rank": 26,
