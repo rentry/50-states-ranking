@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-24T23:25:26.270747+00:00",
+  "scraped_at": "2026-12-25T05:46:26.869140+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 877651.19,
-    "donations_count": 2504,
+    "donated": 877776.19,
+    "donations_count": 2505,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-18T00:29:33.085071+00:00",
+  "baseline_date": "2026-12-18T06:27:24.262046+00:00",
   "states": [
     {
       "rank": 1,
@@ -266,13 +266,29 @@
     },
     {
       "rank": 17,
+      "name": "New Hampshire Battalion",
+      "amount": 17609.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 15,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
+      "amount_7d_ago": 17485.0,
+      "delta_7d": 124.0,
+      "vehicles_delivered_7d_ago": 1.25,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": 2
+    },
+    {
+      "rank": 18,
       "name": "Colorado Battalion",
       "amount": 17564.0,
       "url": "https://car4ukraine.com/campaigns/50forua-colorado-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/colorado.svg",
       "vehicles_delivered": 1.25,
       "includes_help99": false,
-      "fundraising_rank": 15,
+      "fundraising_rank": 16,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/colorado-battalion",
       "amount_7d_ago": 17564.0,
       "delta_7d": 0.0,
@@ -281,32 +297,16 @@
       "rank_improvement_7d": null
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "Wisconsin Battalion",
       "amount": 17511.0,
       "url": "https://car4ukraine.com/campaigns/50forua-wi-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/wisconsin.svg",
       "vehicles_delivered": 1.25,
       "includes_help99": false,
-      "fundraising_rank": 16,
+      "fundraising_rank": 17,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/wisconsin-battalion",
       "amount_7d_ago": 17511.0,
-      "delta_7d": 0.0,
-      "vehicles_delivered_7d_ago": 1.25,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 19,
-      "name": "New Hampshire Battalion",
-      "amount": 17485.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
-      "vehicles_delivered": 1.25,
-      "includes_help99": false,
-      "fundraising_rank": 17,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
-      "amount_7d_ago": 17485.0,
       "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
@@ -667,6 +667,22 @@
       "rank_improvement_7d": null
     },
     {
+      "rank": 17,
+      "name": "New Hampshire Battalion",
+      "amount": 17609.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-new-hampshire-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-hampshire.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 15,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-hampshire-battalion",
+      "amount_7d_ago": 17485.0,
+      "delta_7d": 124.0,
+      "vehicles_delivered_7d_ago": 1.25,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": 2
+    },
+    {
       "rank": 4,
       "name": "Arizona Regiment",
       "amount": 41728.0,
@@ -711,22 +727,6 @@
       "amount_7d_ago": 14009.0,
       "delta_7d": 55.0,
       "vehicles_delivered_7d_ago": 1.0,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 32,
-      "name": "North Carolina Battalion",
-      "amount": 7163.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-nc-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/north-carolina.svg",
-      "vehicles_delivered": 0.5,
-      "includes_help99": false,
-      "fundraising_rank": 30,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/north-carolina-battalion",
-      "amount_7d_ago": 7153.0,
-      "delta_7d": 10.0,
-      "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }
