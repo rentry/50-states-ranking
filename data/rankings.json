@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-26T05:40:18.083570+00:00",
+  "scraped_at": "2026-12-26T12:50:53.657052+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
     "donated": 877906.19,
     "donations_count": 2507,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-19T07:46:00.774935+00:00",
+  "baseline_date": "2026-12-19T14:01:19.978181+00:00",
   "states": [
     {
       "rank": 1,
@@ -226,8 +226,8 @@
       "includes_help99": false,
       "fundraising_rank": 12,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion",
-      "amount_7d_ago": 20459.0,
-      "delta_7d": 125.0,
+      "amount_7d_ago": 20464.0,
+      "delta_7d": 120.0,
       "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -514,8 +514,8 @@
       "includes_help99": false,
       "fundraising_rank": 30,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/north-carolina-battalion",
-      "amount_7d_ago": 7153.0,
-      "delta_7d": 10.0,
+      "amount_7d_ago": 7158.0,
+      "delta_7d": 5.0,
       "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -635,22 +635,6 @@
       "rank_improvement_7d": null
     },
     {
-      "rank": 14,
-      "name": "Tennessee Battalion",
-      "amount": 20584.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
-      "vehicles_delivered": 1.25,
-      "includes_help99": false,
-      "fundraising_rank": 12,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion",
-      "amount_7d_ago": 20459.0,
-      "delta_7d": 125.0,
-      "vehicles_delivered_7d_ago": 1.25,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
       "rank": 17,
       "name": "New Hampshire Battalion",
       "amount": 17609.0,
@@ -695,6 +679,22 @@
       "amount_7d_ago": 30775.0,
       "delta_7d": 120.0,
       "vehicles_delivered_7d_ago": 2.0,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
+      "rank": 14,
+      "name": "Tennessee Battalion",
+      "amount": 20584.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 12,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion",
+      "amount_7d_ago": 20464.0,
+      "delta_7d": 120.0,
+      "vehicles_delivered_7d_ago": 1.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     },
