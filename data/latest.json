@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-27T01:23:22.371732+00:00",
+  "scraped_at": "2026-12-27T08:41:05.661388+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 878943.19,
-    "donations_count": 2508,
+    "donated": 882943.19,
+    "donations_count": 2509,
     "goal": 10000000.0
   },
   "states": [
@@ -138,11 +138,22 @@
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/washington.svg",
       "vehicles_delivered": 1.5,
       "includes_help99": false,
-      "fundraising_rank": 11,
+      "fundraising_rank": 12,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/washington-battalion"
     },
     {
       "rank": 13,
+      "name": "Tennessee Battalion",
+      "amount": 24584.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
+      "vehicles_delivered": 1.25,
+      "includes_help99": false,
+      "fundraising_rank": 11,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion"
+    },
+    {
+      "rank": 14,
       "name": "California Battalion",
       "amount": 22992.22,
       "url": "https://car4ukraine.com/campaigns/50forua-california-battalion",
@@ -151,17 +162,6 @@
       "includes_help99": true,
       "fundraising_rank": 26,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/california-battalion"
-    },
-    {
-      "rank": 14,
-      "name": "Tennessee Battalion",
-      "amount": 20584.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-tennessee-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/tennessee.svg",
-      "vehicles_delivered": 1.25,
-      "includes_help99": false,
-      "fundraising_rank": 12,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/tennessee-battalion"
     },
     {
       "rank": 15,
