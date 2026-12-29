@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-28T18:54:10.500060+00:00",
+  "scraped_at": "2026-12-29T02:19:30.327400+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 883202.19,
-    "donations_count": 2511,
+    "donated": 883321.19,
+    "donations_count": 2512,
     "goal": 10000000.0
   },
   "states": [
@@ -237,7 +237,7 @@
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-york.svg",
       "vehicles_delivered": 1.0,
       "includes_help99": true,
-      "fundraising_rank": 28,
+      "fundraising_rank": 29,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-york-battalion"
     },
     {
@@ -364,12 +364,12 @@
     {
       "rank": 33,
       "name": "New Mexico",
-      "amount": 8512.0,
+      "amount": 8856.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-mexico-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-mexico.svg",
       "vehicles_delivered": 0.25,
       "includes_help99": false,
-      "fundraising_rank": 29,
+      "fundraising_rank": 28,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-mexico-battalion"
     },
     {
