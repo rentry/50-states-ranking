@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-29T02:19:30.327400+00:00",
+  "scraped_at": "2026-12-29T10:45:35.337257+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
-    "donated": 883321.19,
-    "donations_count": 2512,
+    "donated": 883436.19,
+    "donations_count": 2513,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-22T01:18:59.346390+00:00",
+  "baseline_date": "2026-12-22T08:44:36.637523+00:00",
   "states": [
     {
       "rank": 1,
@@ -498,8 +498,8 @@
       "includes_help99": false,
       "fundraising_rank": 27,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/illinois-battalion",
-      "amount_7d_ago": 10010.0,
-      "delta_7d": 249.0,
+      "amount_7d_ago": 10259.0,
+      "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -523,7 +523,7 @@
     {
       "rank": 33,
       "name": "New Mexico",
-      "amount": 8856.0,
+      "amount": 8971.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-mexico-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-mexico.svg",
       "vehicles_delivered": 0.25,
@@ -531,7 +531,7 @@
       "fundraising_rank": 28,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-mexico-battalion",
       "amount_7d_ago": 8512.0,
-      "delta_7d": 344.0,
+      "delta_7d": 459.0,
       "vehicles_delivered_7d_ago": 0.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -621,7 +621,7 @@
     {
       "rank": 33,
       "name": "New Mexico",
-      "amount": 8856.0,
+      "amount": 8971.0,
       "url": "https://car4ukraine.com/campaigns/50forua-new-mexico-battalion",
       "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/new-mexico.svg",
       "vehicles_delivered": 0.25,
@@ -629,7 +629,7 @@
       "fundraising_rank": 28,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/new-mexico-battalion",
       "amount_7d_ago": 8512.0,
-      "delta_7d": 344.0,
+      "delta_7d": 459.0,
       "vehicles_delivered_7d_ago": 0.25,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
@@ -647,22 +647,6 @@
       "amount_7d_ago": 33641.42,
       "delta_7d": 249.0,
       "vehicles_delivered_7d_ago": 1.0,
-      "vehicles_delta_7d": 0.0,
-      "rank_improvement_7d": null
-    },
-    {
-      "rank": 31,
-      "name": "Illinois Battalion",
-      "amount": 10259.0,
-      "url": "https://car4ukraine.com/campaigns/50forua-illinois-battalion",
-      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/illinois.svg",
-      "vehicles_delivered": 0.5,
-      "includes_help99": false,
-      "fundraising_rank": 27,
-      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/illinois-battalion",
-      "amount_7d_ago": 10010.0,
-      "delta_7d": 249.0,
-      "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     },
@@ -727,6 +711,22 @@
       "amount_7d_ago": 30257.0,
       "delta_7d": 100.0,
       "vehicles_delivered_7d_ago": 2.25,
+      "vehicles_delta_7d": 0.0,
+      "rank_improvement_7d": null
+    },
+    {
+      "rank": 9,
+      "name": "Iowa Battalion",
+      "amount": 30905.0,
+      "url": "https://car4ukraine.com/campaigns/50forua-iowa-battalion",
+      "flag_url": "https://brentryanjohnson.com/50-states-ranking/assets/flags/iowa.svg",
+      "vehicles_delivered": 2.0,
+      "includes_help99": false,
+      "fundraising_rank": 5,
+      "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/iowa-battalion",
+      "amount_7d_ago": 30895.0,
+      "delta_7d": 10.0,
+      "vehicles_delivered_7d_ago": 2.0,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
     }
