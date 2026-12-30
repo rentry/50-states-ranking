@@ -1,12 +1,12 @@
 {
-  "scraped_at": "2026-12-29T18:44:15.654562+00:00",
+  "scraped_at": "2026-12-30T00:25:40.814170+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "totals": {
     "donated": 883436.19,
     "donations_count": 2513,
     "goal": 10000000.0
   },
-  "baseline_date": "2026-12-22T16:38:55.634941+00:00",
+  "baseline_date": "2026-12-23T02:09:40.128028+00:00",
   "states": [
     {
       "rank": 1,
@@ -514,8 +514,8 @@
       "includes_help99": false,
       "fundraising_rank": 30,
       "merch_url": "https://50-states-for-ukraine-shop.fourthwall.com/collections/north-carolina-battalion",
-      "amount_7d_ago": 7158.0,
-      "delta_7d": 5.0,
+      "amount_7d_ago": 7163.0,
+      "delta_7d": 0.0,
       "vehicles_delivered_7d_ago": 0.5,
       "vehicles_delta_7d": 0.0,
       "rank_improvement_7d": null
