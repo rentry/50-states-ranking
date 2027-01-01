@@ -1,11 +1,11 @@
 {
-  "scraped_at": "2026-12-31T18:36:47.386113+00:00",
+  "scraped_at": "2027-01-01T00:18:21.006385+00:00",
   "source_url": "https://car4ukraine.com/campaigns/50forua",
   "schema_version": 2,
   "rank_version": 2,
   "totals": {
-    "donated": 899274.19,
-    "donations_count": 2526,
+    "donated": 899301.19,
+    "donations_count": 2527,
     "goal": 10000000.0
   },
   "states": [
